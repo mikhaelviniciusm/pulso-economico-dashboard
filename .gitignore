@@ -1,0 +1,16 @@
+# Ambientes virtuais e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Variáveis locais e arquivos temporários
+.env
+.DS_Store
+*.log
+
+# NOTA: data/economia_brasil.db é intencionalmente versionado como seed/fallback
+# offline compacto (< 2 MiB) para funcionamento imediato na Plotly Cloud.
