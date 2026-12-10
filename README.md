@@ -13,7 +13,6 @@ Aplicação web interativa desenvolvida em **Python + Plotly Dash** para storyte
 5. [Execução Local](#5-execução-local)
 6. [Entrega no GitHub e Deploy na Plotly Cloud](#6-entrega-no-github-e-deploy-na-plotly-cloud)
 7. [Documentação do Projeto (Tópicos da Seção 4.3 do Edital)](#7-documentação-do-projeto-tópicos-da-seção-43-do-edital)
-8. [Modelo de E-mail para Autorização do Professor](#8-modelo-de-e-mail-para-autorização-do-professor)
 
 ---
 
